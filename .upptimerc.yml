@@ -31,7 +31,9 @@ status-website:
   faviconSvg: https://filemorph.io/static/favicon.svg
   favicon: https://filemorph.io/apple-touch-icon.png
   introTitle: "**FileMorph** status"
-  introMessage: "Availability of [filemorph.io](https://filemorph.io), checked about every 5 minutes from GitHub Actions. Outages open an issue in this repository automatically. · Verfügbarkeit von filemorph.io, etwa alle 5 Minuten geprüft."
+  # "Daily" on purpose: GitHub delays and drops scheduled runs, so the
+  # 5-minute schedule ran only 1 to 6 times a day in Nov-Dec 2026.
+  introMessage: "Availability of [filemorph.io](https://filemorph.io), checked daily from GitHub Actions. If a check finds an outage, it opens an issue in this repository automatically. · Verfügbarkeit von filemorph.io, täglich geprüft."
   navbar:
     - title: Status
       href: /filemorph-status/
